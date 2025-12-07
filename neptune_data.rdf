@@ -1,0 +1,1238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+	xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+	xmlns:owl="http://www.w3.org/2002/07/owl#"
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+	xmlns:neptune="http://aws.amazon.com/neptune/vocab/v01/">
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter14">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">Chapter 14 Fixed deck foam systems</rdfs:label>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#DeckFoamSystem"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#IACS_UI_SC147">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Reference"/>
+	<rdfs:label xml:lang="en">IACS UI SC147</rdfs:label>
+	<referenceLink xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">http://103.12.248.9usercommontreeredirect.aspx?category_id=251&amp;node_type=normal&amp;is_leaf=true&amp;is_viewchild=false</referenceLink>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Dim_1">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SCBA_AirVolume">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum volume of air contained in the cylinders for self-contained breathing apparatus.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1,200 l</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SCBA_Lifeline_Length">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum length of fireproof lifeline for each breathing apparatus.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30 m</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Extinguisher_Capacity_Foam">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum capacity for foam extinguishers.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9 l</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#NitrogenSystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ExtinguishingSystem"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#NitrogenVentilation"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#NitrogenAccess"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#MachinerySpace"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CompartmentSpace"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#NitrogenAccess">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Access only from open deck.</rdfs:comment>
+	<accessFrom xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#OpenDeck"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamGeneratorSpacing">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Horizontal spacing shall ensure rapid supply of foam to all parts of the protected space.</rdfs:comment>
+	<requiresTest xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Full scale tests required</requiresTest>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamConcentrateSupply_WithInertGas">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Foam generation duration for tankers with inert gas installation.</rdfs:comment>
+	<hasDuration xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20 min</hasDuration>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#CabinBalconySystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ExtinguishingSystem"/>
+	<isApprovedBy xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Administration based on Guidelines for the approval of fixed pressure water-spraying and water-based fire-extinguishing systems for cabin balconies (MSC/Circ.1268).</isApprovedBy>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FreezingProtection">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:label xml:lang="en">Freezing Protection</rdfs:label>
+	<requirementText xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Any parts of the system which may be subjected to freezing temperatures in service shall be suitably protected against freezing</requirementText>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#AlarmAcknowledgementTime">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">If alarm signals have not been acknowledged within 2 min, an audible fire alarm shall be automatically sounded throughout relevant crew spaces.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2 min</requiredTime>
+	<hasDuration xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2 min</hasDuration>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SmokeDet_Spacing_Area">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maximum floor area per smoke detector.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">74 m²</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#CS_MinWidth">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum clear width for cargo ship stairways and corridors used as means of escape.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">700 mm</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#ApplicatorMinCapacity">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum capacity of any applicator.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">400 l/min</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#PipingRequirement">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Piping system shall be designed to distribute inert gas effectively to all cargo tanks.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#AlarmActivationTime">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The foam system shall be designed to discharge foam within 30 s of activation.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30 s</requiredTime>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter1">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">Chapter 1 General</rdfs:label>
+	<rdfs:comment xml:lang="en">General provisions for fire safety systems</rdfs:comment>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#ApplicationRule"/>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#ToxicMediumRule"/>
+	<hasSection xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Section_1"/>
+	<hasReference xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#IACS_UI_SC147"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter15">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">Chapter 15 Inert gas systems</rdfs:label>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#InertGasSystem"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Shore_Connection_Spec_OD">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Outside diameter of the flange.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">178 mm</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Dim_2">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Extinguisher_MaxMass">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maximum mass of all portable fire extinguishers.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23 kg</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamGeneratorClearance">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Free space required in front of foam outlets.</rdfs:comment>
+	<hasDimension xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1 m</hasDimension>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#IdentificationLevel">
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Passenger ships require detectors to be remotely and individually identifiable. Cargo ships and passenger ship cabin balconies require, as a minimum, section identification capability.</rdfs:comment>
+	<hasDuration xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasDuration>
+	<hasUnit xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#min"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamApplicatorRequirement">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">At least four foam applicators required for all tankers.</rdfs:comment>
+	<minQuantity xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</minQuantity>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#MonitorRequired">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Component"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The system shall contain at least two fixed foam monitors or deck integrated foam nozzles, and at least two hose reels.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FSS_Code">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Document"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter1"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter2"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter3"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter4"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter5"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter6"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter7"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter8"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter9"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter10"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter11"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter12"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter13"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter14"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter15"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter16"/>
+	<hasChapter xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Chapter17"/>
+	<hasVersion xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FSS_10_Amend"/>
+	<effectiveDate xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2012-01-01</effectiveDate>
+	<publishedBy xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#KR"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter16">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">CHAPTER 16 FIXED HYDROCARBON GAS DETECTION SYSTEMS</rdfs:label>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#HydrocarbonGasDetectionSystem"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Shore_Connection_Spec_ID">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Inside diameter of the flange.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">64 mm</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Dim_3">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#DeckHeightSpec">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Specification"/>
+	<hasDimension xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3 m or less</hasDimension>
+	<hasFillingRate xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">two thirds of design filling rate</hasFillingRate>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#InsideFoam_FillingRate">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum design filling rate requirement.</rdfs:comment>
+	<hasDuration xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</hasDuration>
+	<hasUnit xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">min</hasUnit>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SystemReset">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The system shall automatically reset to normal operating condition after alarm and fault conditions are cleared.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamApplicatorCoverage">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Foam from at least two applicators can be directed to any part of cargo tanks deck area.</rdfs:comment>
+	<requiredCoverage xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</requiredCoverage>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter17">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">CHAPTER 17 HELICOPTER FACILITY FOAM FIREFIGHTING APPLIANCES</rdfs:label>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#HelideckFoamSystem"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Shore_Connection_Spec_Pressure">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Specification"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Designed for 1.0 N/mm² service.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.0 N/mm²</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Dim_4">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#CargoSpace">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ProtectedSpace"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamConcentrateSupply_WithoutInertGas">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Foam generation duration for tankers without inert gas installation.</rdfs:comment>
+	<hasDuration xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30 min</hasDuration>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SprinklerPump_OutputRate">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum average application rate over the nominal area covered by the sprinklers.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5 l/m²/min</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#ResponseTime">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alarm shall be received at control unit in not more than 180 seconds for vehicle decks.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">180 S</requiredTime>
+	<applicableTo xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">vehicle decks</applicableTo>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#HeatDet_OperatingTemp">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Heat detectors shall be certified to operate before the temperature exceeds 78ºC.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">78ºC</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#EscapeRouteMarking">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Escape routes shall be clearly marked and illuminated.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#H1_FoamDischarge">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Category H1 helicopter foam discharge requirements.</rdfs:comment>
+	<helicopterLength xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">up to but not including 15 m</helicopterLength>
+	<dischargeRate xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">250 l/min</dischargeRate>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Dim_5">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">.5</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SCBA_Duration">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum functioning period for self-contained breathing apparatus.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30 min</requiredTime>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#MachinerySpace">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ProtectedSpace"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#AmbientTemperature">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Temperature"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ambient temperature for nominal foam expansion ratio measurement.</rdfs:comment>
+	<hasTemperature xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20°C</hasTemperature>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#MainPower">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#PowerSupply"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SprinklerPump_CoverageArea">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum area used to calculate pump capacity.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">280 m²</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#WaterQuality">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:label xml:lang="en">Water Quality Specification</rdfs:label>
+	<requirementText xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Special attention shall be paid to the specification of water quality provided by the system manufacturer to prevent internal corrosion of sprinklers and clogging or blockage arising from products of corrosion or scale-forming minerals</requirementText>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#CargoHoldResponseTime">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alarm shall be received at control unit in not more than 300 seconds for container and general cargo holds.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">300 S</requiredTime>
+	<applicableTo xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">container and general cargo holds</applicableTo>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#PipeInstallation">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sampling pipes shall be installed to ensure representative sampling from all areas of the protected space.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#InertGasSystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#FireSafetySystem"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#OxygenContentLimit"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#DeliveryRate"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Alarm_OxygenContent"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Alarm_PressureLow"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SystemPressure"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#GasComposition"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#HydrocarbonGasDetectionSystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#DetectionSystem"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SamplingInterval"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#AlarmThreshold"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SamplingPoints_Min"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#H2_FoamDischarge">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Category H2 helicopter foam discharge requirements.</rdfs:comment>
+	<helicopterLength xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">from 15 m up to but not including 24 m</helicopterLength>
+	<dischargeRate xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">500 l/min</dischargeRate>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter3">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">Chapter 3 Personnel protection</rdfs:label>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FireFightersOutfit"/>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#EEBD"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#RoRoSpace">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ProtectedSpace"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ro-ro spaces, container holds with reefer containers, and spaces with personnel access.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamConcentrateTemperature">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Temperature"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kinematic viscosity test temperature.</rdfs:comment>
+	<hasTemperature xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</hasTemperature>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#EmergencyPower">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#PowerSupply"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Emergency power supply from outside the protected space.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamTemperatureLimit">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Temperature"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Closed cup temperature limit for foam solution supply rate.</rdfs:comment>
+	<hasTemperature xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">60°C</hasTemperature>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SprinklerPump">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Pump"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#WaterSprayingSystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ExtinguishingSystem"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#MachinerySpace"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CargoPumpRoom"/>
+	<isApprovedBy xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Administration based on Revised Guidelines for the approval of equivalent water-based fire-extinguishing systems (MSC/Circ.1165).</isApprovedBy>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#AlarmSystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#System"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#AlarmSoundLevel"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#AlarmSilencing"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#ControlPanelStatus"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamDurationNoIGS">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sufficient foam concentrate for at least 30 min of foam generation in tankers not fitted with an inert gas installation.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30 min</requiredTime>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamDischargeRate">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum foam system discharge rate determined by multiplying the D-value area by 6 l/min/m².</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">D-value area x 6 l/min/m²</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter13">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">Chapter 13 Arrangement of means of escape</rdfs:label>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#PassengerStairway"/>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CargoShipEscapeRoute"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Extinguisher_Capacity_Powder">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum capacity for powder or carbon dioxide extinguishers.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5 kg</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#CO2System">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ExtinguishingSystem"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CO2_CargoVolPercentage"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CO2_MachineryVolPercentage"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CO2_DischargeTime"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CO2_Controls"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CO2_Temperature"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CO2_Pressure"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CargoSpace"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#MachinerySpace"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#RoRoSpace"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#NitrogenVentilation">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Independent mechanical extraction ventilation system.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6 air changes</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#HighFoam_FillingTime">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Complete filling of largest protected space within 10 minutes.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10 min</requiredTime>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#WaterMistSystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ExtinguishingSystem"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#MachinerySpace"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CargoPumpRoom"/>
+	<isApprovedBy xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Administration based on the guidelines developed by the Organization.</isApprovedBy>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#MonitorOutputRate">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum output of any monitor.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1,250 l/min</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SmallTankerRequirement">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tankers less than 4,000 tonnes deadweight require hose connection for foam applicator.</rdfs:comment>
+	<hasLocation xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">port and starboard at front of poop or accommodation spaces</hasLocation>
+	<maxDeadweight xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4000.0</maxDeadweight>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#GasDistributionSystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Component"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#PipingRequirement"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamOperationDuration">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Quantity of foam concentrate shall be adequate to allow operation of all connected discharge devices for at least 10 min.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10 min</requiredTime>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SamplingPipe">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Component"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#PipeInstallation"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Pump_MinCapacity_LargeCS">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum capacity for cargo ships of 2,000 GT and upwards, and passenger ships less than 1,000 GT.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25 m³/h</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#GasComposition">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Specification"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maximum allowable concentrations in inert gas.</rdfs:comment>
+	<maxOxygen xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5%</maxOxygen>
+	<maxCarbonMonoxide xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">200 ppm</maxCarbonMonoxide>
+	<maxSulphurDioxide xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">50 ppm</maxSulphurDioxide>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter10">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">CHAPTER 10 SAMPLE EXTRACTION SMOKE DETECTION SYSTEMS</rdfs:label>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SampleExtractionSystem"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#ToxicMediumRule">
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The use of a fire-extinguishing medium which, in the opinion of the Administration, either by itself or under expected conditions of use gives off toxic gases, liquids and other substances in such quantities as to endanger life is prohibited.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#OutsideAirFoamSystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ExtinguishingSystem"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#MachinerySpace"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CargoPumpRoom"/>
+	<hasPowerSupply xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#MainPowerSupply"/>
+	<hasPowerSupply xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#EmergencyPowerSupply"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SprinklerTestSwitch">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Component"/>
+	<hasLocation xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Indicating positions</hasLocation>
+	<hasFunction xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Enable alarm and indicator testing for each sprinkler section</hasFunction>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SmokeDetector">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Detector"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#ResponseTime"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CargoHoldResponseTime"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SmokeDet_Sensitivity"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SmokeDet_Spacing"/>
+	<hasLocation xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bridge repeater panel</hasLocation>
+	<hasFunction xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Automatic alarm activation</hasFunction>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#AccumulatorLocation">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Position shall consider effects of ventilation in mechanically ventilated spaces.</rdfs:comment>
+	<position xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">overhead or as high as possible</position>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Pump_MinCapacity_SmallCS">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum capacity for cargo ships less than 2,000 GT.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15 m³/h</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamSolutionRate">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum rate of supply per square metre of cargo tanks deck area.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.6 l/min/m²</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#InertGasGenerator">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Component"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#GeneratorCapacity"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter11">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">Chapter 11 Low-location lighting systems</rdfs:label>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#LLLS"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SCBA_AirCylinder">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Equipment"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">All air cylinders for breathing apparatus shall be interchangeable.</rdfs:comment>
+	<isInterchangeable xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isInterchangeable>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#PortableExtinguisher">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#FireExtinguisher"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Extinguisher_Capacity_Powder"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Extinguisher_Capacity_Foam"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Extinguisher_MaxMass"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#HeatDetector">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Detector"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#HeatDet_OperatingTemp"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#HeatDet_MinTemp"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FuelTank_Duration">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Service fuel tank must allow running on full load for at least three hours, plus 15 hours reserve fuel outside Category A machinery spaces.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3 hours + 15 hours reserve</requiredTime>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamDurationIGS">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sufficient foam concentrate for at least 20 min of foam generation in tankers fitted with an inert gas installation.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20 min</requiredTime>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#GeneratorCapacity">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Generator shall be capable of supplying inert gas at required rate and composition.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#HelideckFoamSystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ExtinguishingSystem"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FoamDischargeRate"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FoamOperationDuration"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#AlarmActivationTime"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#MonitorRequired"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#HoseReelRequired"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#H1_FoamDischarge"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#H2_FoamDischarge"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#H3_FoamDischarge"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter12">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">Chapter 12 Fixed emergency fire pumps</rdfs:label>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#EmergencyFirePump"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Section_1">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Section"/>
+	<rdfs:label xml:lang="en">Application</rdfs:label>
+	<hasSubSection xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Section_1_1"/>
+	<hasSubSection xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Section_1_2"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Shore_Connection_Dimensions">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#DimensionSet"/>
+	<hasDimension xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Dim_1"/>
+	<hasDimension xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Dim_2"/>
+	<hasDimension xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Dim_3"/>
+	<hasDimension xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Dim_4"/>
+	<hasDimension xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Dim_5"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SCBA_Alarm">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#SafetyDevice"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alert system for low air volume in cylinder.</rdfs:comment>
+	<hasAlarmType xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#AudioAlarm"/>
+	<hasAlarmType xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#VisualAlarm"/>
+	<triggerVolume xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">200 l</triggerVolume>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#PortableFoamApplicator">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#FireExtinguisher"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FoamApp_ConcentrateVol"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FoamApp_FlowRate"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#CompartmentSpace">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ProtectedSpace"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Separate compartment for nitrogen generator.</rdfs:comment>
+	<hasDuration xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</hasDuration>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#LowFoam_DischargeTime">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Quantity of foam must be discharged through fixed discharge outlets in no more than 5 min.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5 min</requiredTime>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamConcentrateSupply_30min">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sufficient concentrate for 30 min of full operation for the largest protected space.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30 min</requiredTime>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SprinklerPump">
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SprinklerPump_OutputRate"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SprinklerPump_CoverageArea"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#IsolatorModuleRequirement">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">In cargo ships and passenger ship cabin balconies with individually identifiable systems, isolator modules are not required if the system maintains equivalent section identification capability.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SequentialScanning">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ScanningSystem"/>
+	<hasCalculation xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#ScanningInterval"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SampleExtractionSystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#DetectionSystem"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SensingUnit_Sensitivity"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#AlarmResponseTime_Vehicle"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#AlarmResponseTime_Container"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SamplingInterval"/>
+	<hasComponent xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SensingUnit"/>
+	<hasComponent xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SamplingPipe"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#PassengerStairway">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#EscapeAppliance"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#PS_MinWidth"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#PS_MaxWidth"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#PS_IncreaseRate"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#EmergencyLighting">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Component"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#LightingDuration"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#AlarmThreshold">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Audible and visual alarms initiated when vapour concentration reaches a pre-set value, which shall not be higher than the equivalent of 30% of the lower flammable limit (LFL).</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30% LFL</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#H3_FoamDischarge">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Category H3 helicopter foam discharge requirements.</rdfs:comment>
+	<helicopterLength xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">from 24 m up to but not including 35 m</helicopterLength>
+	<dischargeRate xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">800 l/min</dischargeRate>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter4">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">Chapter 4 Fire extinguishers</rdfs:label>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#PortableExtinguisher"/>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#PortableFoamApplicator"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Section_1_1">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#SubSection"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">This code is applicable to fire safety systems as referred to in chapter II-2 of the 1974 SOLAS Convention, as amended.</rdfs:comment>
+	<referenceDocument xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SOLAS_1974"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#CO2_CargoVolPercentage">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum volume of free gas equal to 30% of the gross volume of the largest cargo space to be protected.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30%</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#TwoSeparateControls">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Two separate controls shall be provided for releasing carbon dioxide.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#NominalFillingTime">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Duration"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The ratio of the height of the protected space to the nominal filling rate.</rdfs:comment>
+	<hasDuration xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">min</hasDuration>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#MSC217_82">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Regulation"/>
+	<rdfs:label xml:lang="en">Resolution MSC.217(82)</rdfs:label>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SprinklerHead">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Component"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Sprinkler_OperatingTemp"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Sprinkler_ApplicationRate"/>
+	<hasInstallation xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SprinklerInstallationReq"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SensingUnit_Sensitivity">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sensing unit shall be certified to operate before the smoke density exceeds 6.65% obscuration per metre.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6.65% obscuration/m</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#CargoShipEscapeRoute">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#EscapeAppliance"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CS_MinWidth"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#LightingDuration">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Emergency lighting shall operate for at least 3 hours.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3 hours</requiredTime>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#OxygenContentLimit">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Inert gas shall be delivered with an oxygen content of not more than 5% by volume.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5% by volume</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SamplingPoints_Min">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A minimum of two hydrocarbon gas sampling points (one lower, one upper) shall be provided where sampling is required.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2 points</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter2">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">Chapter 2 International shore connections</rdfs:label>
+	<rdfs:comment xml:lang="en">Requirements for international shore connections</rdfs:comment>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#ShoreConnection"/>
+	<hasSection xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Section_2_1"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter5">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">Chapter 5 Fixed gas fire-extinguishing systems</rdfs:label>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CO2System"/>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#NitrogenSystem"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Section_1_2">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#SubSection"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Unless expressly provided otherwise, this Code is applicable for the fire safety systems of ships the keels of which are laid or which are at a similar stage of construction on or after 1 July 2002.</rdfs:comment>
+	<applicationDate xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2002-07-01</applicationDate>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FireFightersOutfit">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#PersonnelProtection"/>
+	<hasComponent xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SCBA"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#EEBD_Duration">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum service duration for the EEBD.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10 minutes</requiredTime>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#CO2_MachineryVolPercentage">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum free gas volume: larger of 40% (excluding high casing) or 35% (including casing) of largest machinery space protected.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">40% or 35%</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#LocationRequirement">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Positions not likely to be cut off by a fire in a protected space.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#MSC1_Circ1313">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Regulation"/>
+	<rdfs:label xml:lang="en">MSC.1/Circ.1313</rdfs:label>
+	<description xmlns="http://www.semanticweb.org/fss#" xml:lang="en">Guidance for application of Chapters 4 to 7 and 9 of the FSS Code</description>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#PumpDischarge">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:label xml:lang="en">Pump Discharge Requirements</rdfs:label>
+	<requirementText xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The effective area through the valve and pipe shall be adequate to permit the release of the required pump output while maintaining the pressure in the system</requirementText>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#CableRequirement">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Specification"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cables shall avoid galleys, machinery spaces of category A, and other enclosed spaces of high fire risk except where necessary for fire detection or power supply.</rdfs:comment>
+	<hasRegulation xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2.4.3</hasRegulation>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#AlarmResponseTime_Vehicle">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maximum time for alarm reception for vehicle decks after smoke is introduced at the most remote accumulator.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">180 s</requiredTime>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#LLLS">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#EscapeAppliance"/>
+	<isApprovedBy xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Administration based on guidelines developed by the Organization (resolution A.752(18)) or international standard (ISO 15370:2001).</isApprovedBy>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#PS_MinWidth">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum clear width for passenger ship stairways.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">900 mm</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SamplingInterval">
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30 min</requiredTime>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">120 s</requiredTime>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#PS_IncreaseRate">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum clear width increases by 10 mm for every one person in excess of 90 persons.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10 mm/person</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Alarm_PressureLow">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Audible and visual alarms provided when gas pressure is less than 100 mm water gauge.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">100 mm water gauge</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FireExtinguisher">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#SafetyEquipment"/>
+	<rdfs:label xml:lang="en">Fire Extinguisher</rdfs:label>
+	<rdfs:comment xml:lang="en">Portable fire extinguishing equipment</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter8">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">Chapter 8 Automatic sprinkler, fire detection and fire alarm systems</rdfs:label>
+	<effectiveDate xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2002-07-01</effectiveDate>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#AutomaticSprinklerSystem"/>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SprinklerPump"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SOLAS_1974">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ReferenceDocument"/>
+	<rdfs:label xml:lang="en">SOLAS Convention 1974</rdfs:label>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#ShoreConnection">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#HoseConnection"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Shore_Connection_Spec_OD"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Shore_Connection_Spec_ID"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Shore_Connection_Spec_Pressure"/>
+	<hasDimensions xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Shore_Connection_Dimensions"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#CO2_Temperature">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Temperature"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#LowExpansionFoamSystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ExtinguishingSystem"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#LowFoam_DischargeTime"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SectioningRequirement">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">System may be divided into sections based on largest protected space volume. Adjacent spaces with A-class divisions need not be served simultaneously.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#EmergencyPowerSupply">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#PowerSupply"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Must be provided from outside the protected machinery space.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SmokeDet_Sensitivity">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Smoke detectors in stairways, corridors, and escape routes shall operate between 2% and 12.5% obscuration per metre.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2% to 12.5% obscuration/m</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#ControlPanelStatus">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Control panel must clearly distinguish between different operational states.</rdfs:comment>
+	<hasStatus xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">normal</hasStatus>
+	<hasStatus xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">alarm</hasStatus>
+	<hasStatus xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">acknowledged alarm</hasStatus>
+	<hasStatus xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fault</hasStatus>
+	<hasStatus xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">silenced</hasStatus>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SensingUnit">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Component"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SensingUnit_Sensitivity"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#EmergencyFirePump">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Pump"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Pump_MinCapacity_LargeCS"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Pump_MinCapacity_SmallCS"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FuelTank_Duration"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#DeckFoamSystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ExtinguishingSystem"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FoamSolutionRate"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FoamDurationIGS"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FoamDurationNoIGS"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#MonitorOutputRate"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#ApplicatorMinCapacity"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FoamApplicatorRequirement"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FoamApplicatorCoverage"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CargoTankDeckArea"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SystemPressure">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Pressure"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum system pressure requirement.</rdfs:comment>
+	<hasMinimum xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">100 mm water gauge</hasMinimum>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter9">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">Chapter 9 Fixed fire detection and fire alarm systems</rdfs:label>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FireDetectionSystem"/>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SmokeDetector"/>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#HeatDetector"/>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#AlarmSystem"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#ApplicationRule">
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">This code is applicable to fire safety systems as referred to in chapter II-2 of the 1974 SOLAS Convention, as amended.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Section_2_1">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Section"/>
+	<rdfs:label xml:lang="en">Standard dimensions</rdfs:label>
+	<detailsSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#Shore_Connection_Dimensions"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SCBA">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#BreathingApparatus"/>
+	<hasComponent xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SCBA_AirCylinder"/>
+	<hasComponent xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SCBA_Alarm"/>
+	<hasComponent xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SCBA_Lifeline"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#CO2_Pressure">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Pressure"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#InsideAirFoamSystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ExtinguishingSystem"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#InsideFoam_FillingRate"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#MachinerySpace"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CargoPumpRoom"/>
+	<requiresPower xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#MainPower"/>
+	<requiresPower xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#EmergencyPower"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#TypeA_FoamConcentrate">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#FoamType"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">For polar solvent cargoes listed in IBC Code chapter 17.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SprinklerInstallationReq">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Overhead position with suitable pattern spacing.</rdfs:comment>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nominal area (gross horizontal projection)</appliesTo>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FireDetectionSystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#DetectionSystem"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#AlarmAcknowledgementTime"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#IdentificationLevel"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SystemReset"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#ResponseTime"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CargoHoldResponseTime"/>
+	<hasRequirement xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#IsolatorModuleRequirement"/>
+	<hasCableArrangement xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CableRequirement"/>
+	<hasOperationRequirement xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#ContinuousOperation"/>
+	<hasMaterial xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#NonMetallicMaterial"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#NonMetallicMaterial">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Material"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Must be electrically conductive</rdfs:comment>
+	<hasRestriction xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cannot be made of aluminium</hasRestriction>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#AccumulatorSpacing">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">No part of the overhead deck area shall be more than 12 m measured horizontally from an accumulator.</rdfs:comment>
+	<maxDistance xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12 m</maxDistance>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#DeliveryRate">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">System shall be capable of delivering inert gas at a rate of at least 125% of the maximum rate of discharge capacity of the ship.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">125%</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter6">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">Chapter 6 Fixed foam fire-extinguishing system</rdfs:label>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#HighExpansionFoamSystem"/>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#LowExpansionFoamSystem"/>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#InsideAirFoamSystem"/>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#OutsideAirFoamSystem"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#EEBD">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#EscapeAppliance"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#EEBD_Duration"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#EEBD_Purpose"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#EEBD_Purpose">
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">An EEBD is a device only used for escape from a compartment that has a hazardous atmosphere and shall not be used for fighting fires, entering oxygen deficient voids or tanks, or worn by fire-fighters.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamApp_ConcentrateVol">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Portable tank containing at least 20 liters of foam concentrate, plus one spare tank.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20 liters</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#CO2_DischargeTime">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">85% of the gas must be discharged into the machinery space within 2 min.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2 min</requiredTime>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamConcentrateDensity">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Weight"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maximum foam concentrate density in kg/m3.</rdfs:comment>
+	<hasWeight xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1100.0</hasWeight>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#TypeB_FoamConcentrate">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#FoamType"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">For protection of crude oil, petroleum products and non-polar solvent cargoes.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#MSC206_81">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Regulation"/>
+	<rdfs:label xml:lang="en">Resolution MSC.206(81)</rdfs:label>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Sprinkler_OperatingTemp">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Operating temperature range for sprinklers in accommodation and service spaces.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">68°C to 79°C</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SprinklerControlUnit">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Component"/>
+	<hasRequirement xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Immediate fire indication reception by crew</hasRequirement>
+	<hasLocation xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CrewAccessibleLocation"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#ScanningInterval">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Calculation"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">I = 1.2 x T x N</rdfs:comment>
+	<hasPercentage xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.65</hasPercentage>
+	<hasAllowance xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20%</hasAllowance>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#AlarmSoundLevel">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Audible alarm levels at sleeping positions must be at least 75 dB(A) and 10 dB(A) above ambient noise.</rdfs:comment>
+	<requiredLevel xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">75 dB(A)</requiredLevel>
+	<minimumDifference xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10 dB(A)</minimumDifference>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#AlarmResponseTime_Container">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maximum time for alarm reception for container and general cargo holds after smoke is introduced at the most remote accumulator.</rdfs:comment>
+	<requiredTime xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">300 s</requiredTime>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#PS_MaxWidth">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Dimension"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maximum clear width between handrails for passenger ship stairways.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1,800 mm</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Alarm_OxygenContent">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Audible and visual alarms provided when oxygen content exceeds 5% by volume (and gas is automatically vented to atmosphere).</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5% by volume</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Chapter7">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Chapter"/>
+	<rdfs:label xml:lang="en">Chapter 7 Fixed pressure water-spraying and water-mist fire-extinguishing systems</rdfs:label>
+	<effectiveDate xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2008-07-01</effectiveDate>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#WaterSprayingSystem"/>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#WaterMistSystem"/>
+	<detailsSystem xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CabinBalconySystem"/>
+	<hasApplication xmlns="http://www.semanticweb.org/fss#" xml:lang="en">This chapter details the specifications for fixed pressure water-spraying and water-mist fire-extinguishing systems as required by chapter II-2 of the SOLAS Convention</hasApplication>
+	<hasRegulation xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#MSC217_82"/>
+	<hasRegulation xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#MSC1_Circ1313"/>
+	<hasRegulation xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#MSC206_81"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#KR">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Organization"/>
+	<rdfs:label xml:lang="en">Korean Register</rdfs:label>
+	<hasLogo xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KR_logo.png</hasLogo>
+	<hasDisclaimer xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Although all possible efforts have been made to ensure correctness and completeness of Information contained in this Service, KR, known as Korean Register is not responsible for any errors or omissions made herein</hasDisclaimer>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#FoamApp_FlowRate">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Capacity"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum foam solution flow rate at nominal pressure in the fire main.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">200 l/min</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#CO2_Controls">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Control"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Two separate controls required: one for valve opening and one for gas release. Controls shall be grouped together in as few locations as possible.</rdfs:comment>
+	<hasRequirement xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#TwoSeparateControls"/>
+	<hasRequirement xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#LocationRequirement"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#HighExpansionFoamSystem">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#ExtinguishingSystem"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#HighFoam_FillingTime"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FoamGeneratorSpacing"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FoamGeneratorClearance"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#DeckHeightSpec"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#CargoSpace"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#MachinerySpace"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#RoRoSpace"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#VehicleSpace"/>
+	<appliesTo xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SpecialCategorySpace"/>
+	<hasDuration xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#NominalFillingTime"/>
+	<hasTemperature xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#AmbientTemperature"/>
+	<hasTemperature xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FoamConcentrateTemperature"/>
+	<hasWeight xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#FoamConcentrateDensity"/>
+	<hasDesignRequirement xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SectioningRequirement"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#Sprinkler_ApplicationRate">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum average application rate over nominal area.</rdfs:comment>
+	<value xmlns="http://www.semanticweb.org/fss#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5 l/m²/min</value>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#ContinuousOperation">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#OperationRequirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">System shall be capable of continuous operation at all times.</rdfs:comment>
+	<hasException xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#SequentialScanning"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#AlarmSilencing">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Requirement"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Local audible alarms within cabins cannot be silenced from control panel.</rdfs:comment>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SmokeAccumulator">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#DetectionComponent"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Means may be provided to isolate smoke accumulators in compartments carrying oil or refrigerated cargo alternatively.</rdfs:comment>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#AccumulatorSpacing"/>
+	<hasSpecification xmlns="http://www.semanticweb.org/fss#" rdf:resource="http://www.semanticweb.org/fss#AccumulatorLocation"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://www.semanticweb.org/fss#SamplingInterval">
+	<rdf:type rdf:resource="http://www.semanticweb.org/fss#Performance"/>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maximum allowable interval between scanning the same position twice in a sequential scanning system.</rdfs:comment>
+	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The gas detection equipment shall sample and analyse from each sampling line sequentially at intervals not exceeding 30 min.</rdfs:comment>
+</rdf:Description>
+
+</rdf:RDF>

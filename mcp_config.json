@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "neptune": {
+      "command": "/home/ec2-user/workshops/shi-graphrag-chatbot/venv/bin/python",
+      "args": [
+        "-m",
+        "awslabs.amazon_neptune_mcp_server"
+      ],
+      "env": {
+        "NEPTUNE_GRAPH_ID": "g-l2f02pvwp2",
+        "AWS_REGION": "us-west-2"
+      }
+    }
+  }
+}
